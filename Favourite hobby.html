@@ -1,0 +1,198 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Favorite Hobby</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(270deg, #84A3A6,#ffffff,#84A3A6);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .title-box {
+            display: inline-block;
+            padding: 25px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+            background: white;
+        }
+
+        .title-box h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #003460;
+        }
+
+        .row {
+            max-width: 1200px;
+            margin: 40px auto;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        section {
+            flex: 1 1 400px;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+        }
+
+        .media-box {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h3, h2 {
+            color: #19325f;
+        }
+
+    
+        .iframe-wrap {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .iframe-wrap iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .genre-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 12px;
+        }
+
+        .genre-btn {
+            display: block;
+            text-align: center;
+            padding: 12px 16px;
+            background: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            color: #003460;
+            transition: 0.25s;
+        }
+
+        .genre-btn:hover {
+            background: #e6f0ff;
+            border-color: #7aa7ff;
+            transform: translateY(-2px);
+        }
+
+        .music-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .music-list li {
+            background: #ffffff;
+            padding: 12px 16px;
+            margin: 8px 0;
+            border-radius: 8px;
+            font-weight: 500;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="title-box">
+            <h1>𝘔𝘺 𝘧𝘢𝘷𝘰𝘶𝘳𝘪𝘵𝘦 𝘩𝘰𝘣𝘣𝘺: 𝘓𝘪𝘴𝘵𝘦𝘯𝘪𝘯𝘨 𝘵𝘰 𝘔𝘶𝘴𝘪𝘤</h1>
+        </div>
+    </header>
+
+    <div class="row">
+        <section>
+            <h2>Why music is my favourite?</h2>
+            <p>
+                Music is my favorite hobby because it helps me relax, lifts my mood, and inspires my creativity.
+                Whether I'm studying, resting, or traveling, music is always with me. I love exploring
+                different genres and discovering new artists from around the world :)
+            </p>
+        </section>
+
+        <section>
+            <div class="media-box">
+                <h3>T-pop: BUS</h3>
+                <div class="iframe-wrap">
+                    <iframe
+                        src="https://www.youtube.com/embed/Lgw-71F1PIw?si=tddL0DpuGk5-wm5R"
+                        title="YouTube video player"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="row">
+        <section>
+            <div class="media-box">
+                <h3>J-pop: Fujii Kaze</h3>
+                <div class="iframe-wrap">
+                    <iframe
+                        src="https://www.youtube.com/embed/ptiK8U4WlSc?si=5VjRnrScNAGTDbjG"
+                        title="YouTube video player"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>My Favorite Music Genres</h2>
+            <div class="genre-buttons">
+                <a href="Pop.html" class="genre-btn">Pop</a>
+                <a href="T-pop.html" class="genre-btn">T-pop</a>
+                <a href="J-pop.html" class="genre-btn">J-pop</a>
+                <a href="Modern Jazz.html" class="genre-btn">Modern Jazz</a>
+            </div>
+        </section>
+    </div>
+
+    <div class="row">
+        <section>
+            <h2>Artists I Like</h2>
+            <p>I listen to a wide variety of music, so there are quite a lot of people I like :P</p>
+            <ul class="music-list">
+                <li>T-pop: BUS, LYKN, Proxie, Jeff Satur, Tilly Birds, Three Man Down, Ink Waruntorn, BOWKYLION, and many more.</li>
+                <li>J-pop: Fujii Kaze, Vaundy, Saucy Dog, Miki Matsubara, Mai Kuraki, and many more.</li>
+                <li>Modern Jazz: Risa Narisa, Laufey, and Beabadoobee.</li>
+            </ul>
+        </section>
+    </div>
+
+</body>
+</html>
+
